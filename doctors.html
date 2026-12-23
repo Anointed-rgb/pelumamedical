@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors | Peluma Medical Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/main-logo.jpeg">
+</head>
+<body class="flex flex-col min-h-screen">
+    <!-- FIXED HEADER: Top bar hides on scroll, Logo & Menu stay hung -->
+    <header id="site-header">
+        <!-- 1. TOP EMERGENCY BAR (Hides on scroll) -->
+        <div id="top-bar" class="bg-blue-950 text-white text-xs sm:text-sm py-2 px-4 border-b border-blue-900">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-4">
+                    <span class="inline-flex items-center gap-1.5 font-semibold text-red-300">
+                        <i data-lucide="phone-call" class="w-3.5 h-3.5"></i>
+                        24/7 Emergency: <a href="tel:+254700911911" class="text-white hover:underline">+254 700 911 911</a>
+                    </span>
+                    <span class="hidden md:inline text-blue-700">|</span>
+                    <span class="hidden md:inline-flex items-center gap-1.5 text-blue-200">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-sky-400"></i>
+                        Nyeri, Kenya
+                    </span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a href="service-detail.html?service=emergency" class="text-red-300 hover:text-white font-medium hidden sm:inline">Emergency Info</a>
+                    <a href="appointments.html" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold px-3.5 py-1 rounded-full transition shadow-sm inline-flex items-center gap-1.5">
+                        <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i> Book Appointment
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. MAIN NAVIGATION BAR (Stays hung at top) -->
+        <div id="main-nav-bar" class="border-b border-blue-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-20">
+                    <a href="index.html" class="flex items-center gap-3 shrink-0">
+                        <img src="images/main-logo.jpeg" alt="Peluma Medical Center Logo" class="h-14 w-auto object-contain rounded-lg">
+                        <div class="flex flex-col leading-tight">
+                            <span class="text-lg sm:text-xl font-extrabold text-blue-950 tracking-tight">PELUMA</span>
+                            <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest text-teal-600">Medical Center</span>
+                        </div>
+                    </a>
+
+                    <nav class="hidden lg:flex items-center gap-1 xl:gap-2">
+                        <a href="index.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition text-slate-700 hover:text-blue-900 hover:bg-blue-50">Home</a>
+
+                        <!-- SERVICES MEGA-DROPDOWN -->
+                        <div class="mega-menu-parent relative">
+                            <a href="services.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition text-slate-700 hover:text-blue-900 hover:bg-blue-50 inline-flex items-center gap-1">
+                                Our Services <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                            </a>
+                            <div class="mega-menu absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[92vw] max-w-5xl z-50">
+                                <div class="bg-white rounded-2xl shadow-2xl border border-blue-100 p-6 mega-menu-scroll max-h-[75vh] overflow-y-auto">
+                                    <div class="grid grid-cols-3 lg:grid-cols-5 gap-5 text-sm">
+                                        <div>
+                                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 mb-2 border-b border-blue-50 pb-1.5">Clinical</h4>
+                                            <ul class="space-y-1.5">
+                                                <li><a href="service-detail.html?service=outpatient" class="text-slate-600 hover:text-sky-600 block">Outpatient Services</a></li>
+                                                <li><a href="service-detail.html?service=inpatient" class="text-slate-600 hover:text-sky-600 block">Inpatient Services</a></li>
+                                                <li><a href="service-detail.html?service=emergency" class="text-red-600 font-semibold hover:text-red-700 block">Emergency Care</a></li>
+                                                <li><a href="service-detail.html?service=surgical" class="text-slate-600 hover:text-sky-600 block">Surgical Services</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 mb-2 border-b border-blue-50 pb-1.5">Specialized</h4>
+                                            <ul class="space-y-1.5">
+                                                <li><a href="service-detail.html?service=cardiology" class="text-slate-600 hover:text-sky-600 block">Cardiology</a></li>
+                                                <li><a href="service-detail.html?service=dental" class="text-slate-600 hover:text-sky-600 block">Dental Clinic</a></li>
+                                                <li><a href="service-detail.html?service=ophthalmology" class="text-slate-600 hover:text-sky-600 block">Eye Clinic</a></li>
+                                                <li><a href="service-detail.html?service=ent" class="text-slate-600 hover:text-sky-600 block">ENT Clinic</a></li>
+                                                <li><a href="service-detail.html?service=orthopedics" class="text-slate-600 hover:text-sky-600 block">Orthopedics</a></li>
+                                                <li><a href="service-detail.html?service=dermatology" class="text-slate-600 hover:text-sky-600 block">Dermatology</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 mb-2 border-b border-blue-50 pb-1.5">Diagnostics</h4>
+                                            <ul class="space-y-1.5">
+                                                <li><a href="service-detail.html?service=laboratory" class="text-slate-600 hover:text-sky-600 block">Laboratory Services</a></li>
+                                                <li><a href="service-detail.html?service=radiology" class="text-slate-600 hover:text-sky-600 block">Radiology &amp; Imaging</a></li>
+                                                <li><a href="service-detail.html?service=ecg" class="text-slate-600 hover:text-sky-600 block">ECG Services</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 mb-2 border-b border-blue-50 pb-1.5">Mother &amp; Child</h4>
+                                            <ul class="space-y-1.5">
+                                                <li><a href="service-detail.html?service=maternity" class="text-slate-600 hover:text-sky-600 block">Maternity</a></li>
+                                                <li><a href="service-detail.html?service=antenatal" class="text-slate-600 hover:text-sky-600 block">Antenatal &amp; Postnatal</a></li>
+                                                <li><a href="service-detail.html?service=child-welfare" class="text-slate-600 hover:text-sky-600 block">Child Welfare</a></li>
+                                                <li><a href="service-detail.html?service=immunization" class="text-slate-600 hover:text-sky-600 block">Immunization</a></li>
+                                            </ul>
+                                        </div>
+                                        <div>
+                                            <h4 class="text-xs font-bold uppercase tracking-wider text-blue-900 mb-2 border-b border-blue-50 pb-1.5">Support</h4>
+                                            <ul class="space-y-1.5">
+                                                <li><a href="service-detail.html?service=pharmacy" class="text-slate-600 hover:text-sky-600 block">Pharmacy</a></li>
+                                                <li><a href="service-detail.html?service=physiotherapy" class="text-slate-600 hover:text-sky-600 block">Physiotherapy</a></li>
+                                                <li><a href="service-detail.html?service=psychiatry" class="text-slate-600 hover:text-sky-600 block">Mental Health</a></li>
+                                                <li><a href="about.html#insurance" class="text-slate-600 hover:text-sky-600 block">Insurance &amp; Claims</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="about.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition text-slate-700 hover:text-blue-900 hover:bg-blue-50">About Us</a>
+                        <a href="doctors.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition bg-blue-900 text-white">Doctors</a>
+                        <a href="appointments.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition text-slate-700 hover:text-blue-900 hover:bg-blue-50">Appointments</a>
+                        <a href="contact.html" class="px-3 py-2 rounded-lg text-sm font-semibold transition text-slate-700 hover:text-blue-900 hover:bg-blue-50">Contact</a>
+                    </nav>
+
+                    <div class="hidden lg:flex items-center">
+                        <a href="service-detail.html?service=emergency" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition inline-flex items-center gap-2 shadow-sm">
+                            <i data-lucide="ambulance" class="w-4 h-4"></i> Emergency
+                        </a>
+                    </div>
+
+                    <button id="mobile-menu-btn" aria-label="Toggle menu" class="lg:hidden p-2 rounded-xl text-blue-950 hover:bg-blue-50">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-blue-100 max-h-[80vh] overflow-y-auto px-4 py-4 space-y-2 shadow-lg">
+                <a href="index.html" class="block px-4 py-2.5 rounded-xl font-semibold text-blue-950 hover:bg-blue-50">Home</a>
+                <div class="border border-blue-100 rounded-xl overflow-hidden">
+                    <button id="mobile-services-toggle" class="w-full flex justify-between items-center px-4 py-2.5 font-semibold text-blue-950 bg-blue-50/50">
+                        <span>Our Services</span>
+                        <i data-lucide="chevron-down" id="mobile-services-chevron" class="w-4 h-4 transition-transform"></i>
+                    </button>
+                    <div id="mobile-services-panel" class="hidden px-4 py-3 grid grid-cols-2 gap-2 text-sm">
+                        <a href="service-detail.html?service=outpatient" class="text-slate-600 py-1">Outpatient</a>
+                        <a href="service-detail.html?service=inpatient" class="text-slate-600 py-1">Inpatient</a>
+                        <a href="service-detail.html?service=emergency" class="text-red-600 font-medium py-1">Emergency</a>
+                        <a href="service-detail.html?service=maternity" class="text-slate-600 py-1">Maternity</a>
+                        <a href="service-detail.html?service=laboratory" class="text-slate-600 py-1">Laboratory</a>
+                        <a href="service-detail.html?service=radiology" class="text-slate-600 py-1">Radiology</a>
+                        <a href="service-detail.html?service=pharmacy" class="text-slate-600 py-1">Pharmacy</a>
+                        <a href="service-detail.html?service=surgical" class="text-slate-600 py-1">Surgery</a>
+                        <a href="service-detail.html?service=cardiology" class="text-slate-600 py-1">Cardiology</a>
+                        <a href="service-detail.html?service=dental" class="text-slate-600 py-1">Dental</a>
+                    </div>
+                </div>
+                <a href="about.html" class="block px-4 py-2.5 rounded-xl font-semibold text-blue-950 hover:bg-blue-50">About Us</a>
+                <a href="doctors.html" class="block px-4 py-2.5 rounded-xl font-semibold text-blue-950 hover:bg-blue-50">Doctors</a>
+                <a href="appointments.html" class="block px-4 py-2.5 rounded-xl font-semibold text-blue-950 hover:bg-blue-50">Appointments</a>
+                <a href="contact.html" class="block px-4 py-2.5 rounded-xl font-semibold text-blue-950 hover:bg-blue-50">Contact</a>
+            </div>
+        </div>
+    </header>
+    <div class="header-spacer"></div>
+
+    <main class="flex-grow page-view">
+        <section class="bg-blue-950 text-white py-14">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Our Medical Team</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-3">Doctors &amp; Specialists Directory</h1>
+                <p class="text-blue-200 max-w-2xl">Filter our experienced consultants by department and book your appointment directly.</p>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-wrap gap-2 mb-8">
+                <button data-filter="all" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-blue-900 text-white border-blue-900">All Departments</button>
+                <button data-filter="outpatient" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Internal Medicine</button>
+                <button data-filter="cardiology" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Cardiology</button>
+                <button data-filter="maternity" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Mother &amp; Child</button>
+                <button data-filter="surgical" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Surgery &amp; Ortho</button>
+                <button data-filter="dental" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Dental</button>
+                <button data-filter="radiology" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Radiology</button>
+                <button data-filter="physiotherapy" class="doc-filter-btn px-4 py-2 rounded-full text-sm font-semibold border bg-white text-slate-700 border-slate-200">Physiotherapy</button>
+            </div>
+            <div id="doctors-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+    </main>
+    <!-- FOOTER -->
+    <footer class="bg-blue-950 text-blue-100 mt-auto border-t border-blue-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="images/main-logo.jpeg" alt="Peluma Medical Center Logo" class="h-12 w-auto rounded-lg bg-white p-1">
+                    <div>
+                        <p class="text-lg font-extrabold text-white leading-none">PELUMA</p>
+                        <p class="text-[10px] uppercase tracking-widest text-sky-300 font-semibold">Medical Center</p>
+                    </div>
+                </div>
+                <p class="text-sm text-blue-200/80 leading-relaxed mb-4">Your Health Is Our Concern. Delivering modern, compassionate, blue-standard healthcare 24/7.</p>
+                <div class="inline-flex items-center gap-2 bg-red-600/20 border border-red-500/40 text-red-200 px-3.5 py-2 rounded-xl text-sm font-semibold">
+                    <i data-lucide="phone-call" class="w-4 h-4"></i> 24/7 ER: +254 700 911 911
+                </div>
+            </div>
+            <div>
+                <h3 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Quick Links</h3>
+                <ul class="space-y-2 text-sm text-blue-200">
+                    <li><a href="index.html" class="hover:text-white">Home</a></li>
+                    <li><a href="about.html" class="hover:text-white">About Us</a></li>
+                    <li><a href="services.html" class="hover:text-white">Our Services</a></li>
+                    <li><a href="doctors.html" class="hover:text-white">Doctors Directory</a></li>
+                    <li><a href="appointments.html" class="hover:text-white">Book Appointment</a></li>
+                    <li><a href="contact.html" class="hover:text-white">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Departments</h3>
+                <ul class="space-y-2 text-sm text-blue-200">
+                    <li><a href="service-detail.html?service=outpatient" class="hover:text-white">Outpatient Services</a></li>
+                    <li><a href="service-detail.html?service=inpatient" class="hover:text-white">Inpatient &amp; Wards</a></li>
+                    <li><a href="service-detail.html?service=maternity" class="hover:text-white">Mother &amp; Child Health</a></li>
+                    <li><a href="service-detail.html?service=laboratory" class="hover:text-white">Laboratory Services</a></li>
+                    <li><a href="service-detail.html?service=radiology" class="hover:text-white">Radiology &amp; Imaging</a></li>
+                    <li><a href="service-detail.html?service=surgical" class="hover:text-white">Surgical Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">Contact Info</h3>
+                <ul class="space-y-2.5 text-sm text-blue-200">
+                    <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-sky-400 shrink-0 mt-0.5"></i> Nyeri, Kenya</li>
+                    <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-sky-400 shrink-0"></i> +254 20 555 0140 / +254 711 222 333</li>
+                    <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-sky-400 shrink-0"></i> care@pelumamedical.co.ke</li>
+                </ul>
+            </div>
+        </div>
+        <div class="border-t border-blue-900 py-5 text-center text-xs text-blue-300/80">
+            &copy; 2026 Peluma Medical Center. All Rights Reserved. | Your Health Is Our Concern. Developer <a href="#">Simon</a>
+        </div>
+    </footer>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmation-modal" class="hidden fixed inset-0 z-[100] bg-blue-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 shadow-2xl text-center">
+            <div class="w-16 h-16 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center mx-auto mb-4">
+                <i data-lucide="check-circle-2" class="w-9 h-9"></i>
+            </div>
+            <h3 id="modal-title" class="text-xl font-bold text-blue-950 mb-2">Confirmed!</h3>
+            <p id="modal-message" class="text-sm text-slate-600 mb-6"></p>
+            <button id="modal-close-btn" class="w-full bg-blue-900 hover:bg-blue-800 text-white font-semibold py-3 rounded-xl transition">Done</button>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
